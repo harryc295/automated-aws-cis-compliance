@@ -11,6 +11,14 @@ terraform {
       version = "~> 2.0"
     }
   }
+
+  backend "s3" {
+    bucket         = "compliance-guard-data-557393770551"
+    key            = "terraform/state/cis-remediation.tfstate"
+    region         = "us-east-1"
+    use_lockfile = true
+    encrypt      = true
+  }
 }
 
 provider "aws" {
