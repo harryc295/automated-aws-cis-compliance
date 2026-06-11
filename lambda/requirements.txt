@@ -1,0 +1,5 @@
+# boto3 is pre-installed in the Python 3.11 Lambda runtime.
+# Pin a minimum version here so local development environments
+# and any custom Lambda layers stay in sync.
+boto3>=1.34.0
+botocore>=1.34.0
